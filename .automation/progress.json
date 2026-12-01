@@ -9,11 +9,11 @@
     "push_minute_local": 0
   },
   "total_learning_days": 120,
-  "current_day_index": 73,
+  "current_day_index": 74,
   "current_phase": 4,
   "current_week": 15,
-  "last_pushed_date": "2026-11-30",
-  "last_pushed_day_index": 73,
+  "last_pushed_date": "2026-12-01",
+  "last_pushed_day_index": 74,
   "status": "active",
-  "notes": "已推送 Day 73：主管-工人模式（Supervisor 路由分派）。下次应推送 Day 74（共享黑板 / 消息总线）。"
+  "notes": "已推送 Day 74：共享黑板 / 消息总线。下次应推送 Day 75（周挑战：三角色协作）。"
 }
