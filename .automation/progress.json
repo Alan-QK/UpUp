@@ -9,11 +9,11 @@
     "push_minute_local": 0
   },
   "total_learning_days": 120,
-  "current_day_index": 74,
+  "current_day_index": 75,
   "current_phase": 4,
   "current_week": 15,
-  "last_pushed_date": "2026-12-01",
-  "last_pushed_day_index": 74,
+  "last_pushed_date": "2026-12-02",
+  "last_pushed_day_index": 75,
   "status": "active",
-  "notes": "已推送 Day 74：共享黑板 / 消息总线。下次应推送 Day 75（周挑战：三角色协作）。"
+  "notes": "已推送 Day 75：周挑战·三角色协作。下次应推送 Day 76（HITL 审批节点）。"
 }
