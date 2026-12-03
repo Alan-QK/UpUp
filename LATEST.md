@@ -1,22 +1,22 @@
 # 今日学习推送
 
-> 更新日期：2026-12-02  
-> 学习日：Day **75** / 120 · Phase 4 · Week 15
+> 更新日期：2026-12-03  
+> 学习日：Day **76** / 120 · Phase 4 · Week 16
 
 ## 主题
 
-**周挑战：三角色协作**
+**HITL 审批节点**
 
 ## 今日要做什么
 
-1. 阅读笔记：[`daily/2026-12-02/notes.md`](./daily/2026-12-02/notes.md)
-2. 完成练习：[`daily/2026-12-02/`](./daily/2026-12-02/)
-3. 跑通：`cd daily/2026-12-02/exercise && python3 -m pytest -q`
-4. 手工试跑：`python3 main.py --demo` / `--revise-demo` / `--report`
+1. 阅读笔记：[`daily/2026-12-03/notes.md`](./daily/2026-12-03/notes.md)
+2. 完成练习：[`daily/2026-12-03/`](./daily/2026-12-03/)
+3. 跑通：`cd daily/2026-12-03/exercise && python3 -m pytest -q`
+4. 手工试跑：`python3 main.py --demo` / `--branch approve|reject|abort` / `--report`
 
 ## 一句话练习
 
-综合语料检索、黑板总线与审校打回，跑通研究→写作→审校可演示闭环。
+在自动审校之后加一道发布前人工确认：按风险策略批准/拒绝/改稿/超时，并留下可回放 trace。
 
 ## 进度
 
