@@ -9,11 +9,11 @@
     "push_minute_local": 0
   },
   "total_learning_days": 120,
-  "current_day_index": 83,
+  "current_day_index": 84,
   "current_phase": 5,
   "current_week": 17,
-  "last_pushed_date": "2026-12-29",
-  "last_pushed_day_index": 83,
+  "last_pushed_date": "2026-12-30",
+  "last_pushed_day_index": 84,
   "status": "active",
-  "notes": "已推送 Day 83：SSE 流式接口（POST /chat/stream + delta/done 事件协议）。下次应推送 Day 84（会话存储与 session_id 续聊）。"
+  "notes": "已推送 Day 84：会话存储与 session_id 续聊（InMemorySessionStore + GET /sessions/{id}）。下次应推送 Day 85（周挑战：完善 OpenAPI）。"
 }
