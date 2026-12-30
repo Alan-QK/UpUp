@@ -1,22 +1,22 @@
 # 今日学习推送
 
-> 更新日期：2026-07-31  
-> 学习日：Day **9** / 120 · Phase 1 · Week 2
+> 更新日期：2026-12-30  
+> 学习日：Day **84** / 120 · Phase 5 · Week 17
 
 ## 主题
 
-**环境变量与密钥管理**
+**会话存储与 session_id 续聊**
 
 ## 今日要做什么
 
-1. 阅读笔记：[`daily/2026-07-31/notes.md`](./daily/2026-07-31/notes.md)
-2. 完成练习：[`daily/2026-07-31/`](./daily/2026-07-31/)
-3. 跑通：`cd daily/2026-07-31/exercise && python3 -m pytest -q`
-4. 手工试跑：`python3 main.py`
+1. 阅读笔记：[`daily/2026-12-30/notes.md`](./daily/2026-12-30/notes.md)
+2. 完成练习：[`daily/2026-12-30/`](./daily/2026-12-30/)
+3. 跑通：`cd daily/2026-12-30/exercise && python3 -m pytest -q`
+4. 手工试跑：`python3 main.py demo` / `routes`（可选 `serve`）
 
 ## 一句话练习
 
-手写 `.env` 加载器：解析、注入、必填校验与密钥脱敏；API Key 永不写进代码。
+实现内存会话库：自动签发 `session_id`、多轮 `turn=N | echo`、`GET /sessions/{id}` 回看；`/chat` 与 `/chat/stream` 共用同一 store。
 
 ## 进度
 
